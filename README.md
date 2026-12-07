@@ -1,4 +1,4 @@
-Causality, Seriousness, and Expectedness
+# Causality, Seriousness, and Expectedness
 
 **Training only:** all products, people, cases, and events below are fictional. This is not medical advice and must not be used for real safety reporting.
 
